@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Objednávka — gymshirt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-page="cart">
+  <a class="skip" href="#content">Přeskočit na obsah</a>
+  <div id="site-header"></div>
+  <main id="content" class="section">
+    <div class="page checkout">
+      <div id="order-success" hidden></div>
+      <div id="checkout-empty" hidden>
+        <h1 class="section__title">Košík je prázdný</h1>
+        <a class="btn" href="/products">Zpět k produktům</a>
+      </div>
+      <form id="order-form" novalidate>
+        <p class="eyebrow">Doprava</p>
+        <h1 class="section__title">Dodací údaje</h1>
+        <p id="checkout-summary">K úhradě <strong id="checkout-total">0 Kč</strong>. Doprava zdarma.</p>
+        <p class="form-error" id="form-error" hidden></p>
+        <div class="form-grid">
+          <label>
+            Jméno
+            <input name="firstName" autocomplete="given-name" maxlength="50">
+            <span class="field-error" data-error-for="firstName"></span>
+          </label>
+          <label>
+            Příjmení
+            <input name="lastName" autocomplete="family-name" maxlength="50">
+            <span class="field-error" data-error-for="lastName"></span>
+          </label>
+          <label>
+            E-mail
+            <input name="email" type="email" autocomplete="email">
+            <span class="field-error" data-error-for="email"></span>
+          </label>
+          <label>
+            Telefon
+            <input name="phone" type="tel" autocomplete="tel">
+            <span class="field-error" data-error-for="phone"></span>
+          </label>
+          <label class="wide">
+            Ulice a číslo popisné
+            <input name="address" autocomplete="street-address" maxlength="120">
+            <span class="field-error" data-error-for="address"></span>
+          </label>
+          <label>
+            Město
+            <input name="city" autocomplete="address-level2" maxlength="60">
+            <span class="field-error" data-error-for="city"></span>
+          </label>
+          <label>
+            PSČ
+            <input name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="6">
+            <span class="field-error" data-error-for="zip"></span>
+          </label>
+        </div>
+        <button class="btn" type="submit">Dokončit objednávku</button>
+      </form>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="/js/cart.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/cookies.js"></script>
+  <script src="/js/checkout.js"></script>
+</body>
+</html>

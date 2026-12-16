@@ -1,0 +1,121 @@
+:root {
+  --black: #111111;
+  --white: #ffffff;
+  --gray: #f7f7f7;
+  --muted: #6d6d6d;
+  --line: #e6e6e6;
+  --danger: #b42318;
+  --nav-height: 72px;
+  --page: min(1440px, calc(100% - 3rem));
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--black);
+  background: var(--white);
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: inherit; }
+
+button, input { font: inherit; color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 50;
+  padding: 0.6rem 0.8rem;
+  background: var(--white);
+}
+
+.skip:focus { top: 0.5rem; }
+
+h1, h2, h3, p { margin-top: 0; }
+
+h1, h2, .logo {
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+}
+
+.page {
+  width: var(--page);
+  margin-inline: auto;
+}
+
+.section { padding: 4.5rem 0; }
+
+.section__title {
+  margin-bottom: 1.5rem;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  margin-bottom: 0.8rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.85rem 1.4rem;
+  border: 1px solid var(--black);
+  background: var(--black);
+  color: var(--white);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover { background: #2a2a2a; }
+
+.btn--light {
+  border-color: var(--white);
+  background: var(--white);
+  color: var(--black);
+}
+
+.btn--light:hover { background: var(--gray); }
+
+.btn--ghost {
+  background: transparent;
+  color: var(--black);
+}
+
+.btn--ghost:hover { background: var(--gray); }
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.status {
+  color: var(--muted);
+  padding: 1rem 0;
+}

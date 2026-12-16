@@ -1,0 +1,20 @@
+<header class="nav">
+  <div class="nav__inner">
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Otevřít menu">
+      <span></span>
+    </button>
+    <a class="logo" href="/">gymshirt</a>
+    <nav class="nav__links" id="site-nav">
+      <a href="/" data-nav="home">Domů</a>
+      <a href="/products" data-nav="products">Produkty</a>
+      <a href="/about" data-nav="about">O nás</a>
+    </nav>
+    <a class="nav__cart" href="/cart" aria-label="Košík" data-nav="cart">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+        <path d="M6 7h12l-1 13H7L6 7z"></path>
+        <path d="M9 7a3 3 0 0 1 6 0"></path>
+      </svg>
+      <span class="nav__count" id="cart-count">0</span>
+    </a>
+  </div>
+</header>
